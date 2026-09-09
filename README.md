@@ -24,7 +24,7 @@
 
 Отлично! Теперь нужно сделать этот текст в 3D ведь насколько я помню он в 3D был.
 
-[Star Wars Text (Version 6 - 3D Generate Text) | Babylon.js Playground](https://playground.babylonjs.com/#BMOG4G#7)
+[Star Wars Text (Version 6 - 3D Generate Text) | Babylon.js Playground](https://playground.babylonjs.com/#BMOG4G#8)
 
 Добавим URL картинки.
 
