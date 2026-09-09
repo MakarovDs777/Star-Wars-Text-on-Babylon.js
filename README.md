@@ -28,7 +28,7 @@
 
 Добавим URL картинки.
 
-[Star Wars Text (Version 7 - 3D Generate Text + URL images) | Babylon.js Playground](https://playground.babylonjs.com/#PGHI8Q#9)
+[Star Wars Text (Version 7 - 3D Generate Text + URL images) | Babylon.js Playground](https://playground.babylonjs.com/#PGHI8Q#10)
 
 Третья версия только вместо URL предустановленные LZW картинки.
 
