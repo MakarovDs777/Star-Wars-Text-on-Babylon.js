@@ -33,3 +33,7 @@
 Третья версия только вместо URL предустановленные LZW картинки.
 
 [Star Wars Text (Version 8 - 3 version but no URL just LZW image) | Babylon.js Playground](https://playground.babylonjs.com/#TOVKRV#3)
+
+Тоже что и 6 версия только тексты 3D генерируется по мере движения камеры.
+
+[Star Wars Text (Version 9 - 3D Generate Text Procedural) | Babylon.js Playground](https://playground.babylonjs.com/#TLA7JQ)
