@@ -38,6 +38,6 @@
 
 [Star Wars Text (Version 9 - 3D Generate Text Procedural) | Babylon.js Playground](https://playground.babylonjs.com/#TLA7JQ)
 
-Как достали это красно-чёрные полоски шахматные давайте не будем использовать хостингом картинок а сделаем картинку изнутри кода.
+Как достали это красно-чёрные полоски шахматные давайте не будем использовать хостинг картинок а сделаем картинку изнутри кода.
 
 [Star Wars Text (Version 10 - 3D Generate Text Procedural LZW no space just dict) | Babylon.js Playground](https://playground.babylonjs.com/#E8VIUK)
