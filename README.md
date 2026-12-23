@@ -41,3 +41,7 @@
 Как достали это красно-чёрные полоски шахматные давайте не будем использовать хостинг картинок а сделаем картинку изнутри кода.
 
 [Star Wars Text (Version 10 - 3D Generate Text Procedural LZW no space just dict) | Babylon.js Playground](https://playground.babylonjs.com/#E8VIUK)
+
+Отлично к пердыдущей версией давайте добавим кнопку скачивания OBJ.
+
+[Star Wars Text (Version 11 - 3D Generate Text Procedural LZW no space just dict + OBJ download) | Babylon.js Playground](https://playground.babylonjs.com/#P9SRFW)
